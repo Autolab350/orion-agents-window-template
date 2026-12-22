@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orion Agents Window template</title>
+    <link rel="stylesheet" href="./template.css" />
+  </head>
+  <body>
+    <aside class="rail">
+      <p class="rail-kicker">Template</p>
+      <h1>Agents Window shell</h1>
+      <p class="rail-note">500×800 is the smallest size. Drag the corner to expand. Chat reads the live OpenCode stream.</p>
+      <p class="rail-size" id="rail-size">500×800</p>
+      <button class="rail-reset" type="button" id="size-reset">Reset to 500×800</button>
+      <nav class="rail-nav" id="nav"></nav>
+    </aside>
+    <main class="stage">
+      <div class="phone-wrap">
+        <div class="phone" id="phone"></div>
+        <button class="resize-handle" id="resize-handle" type="button" title="Drag to expand" aria-label="Drag to expand"></button>
+      </div>
+      <p class="stage-note" id="caption">Home</p>
+    </main>
+    <script src="./template.js"></script>
+  </body>
+</html>
